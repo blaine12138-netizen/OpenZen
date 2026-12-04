@@ -153,7 +153,7 @@ implements SettingRenderer {
             NumberSettingRenderer.applyValueStatic(editingNumberSetting, parsed);
             PanelClickGui.panelClickGui.addToast(editingNumberSetting.getName() + " set to " + String.format(Locale.US, "%.1f", new Object[]{parsed}));
         } catch (NumberFormatException numberFormatException) {
-            PanelClickGui.panelClickGui.addToast("Invalid input, edit cancelled");
+            PanelClickGui.panelClickGui.addToast("输入无效，已取消编辑");
         }
         NumberSettingRenderer.cancelEdit();
     }

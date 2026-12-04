@@ -12,10 +12,10 @@ import shit.zen.settings.impl.ModeSetting;
 public class ClickGuiModule
 extends Module {
     public static final Logger LOGGER = LogManager.getLogger(ClickGuiModule.class);
-    public final ModeSetting styleSetting = new ModeSetting("Mode", "Old", "Panel", "New").withDefault("Old");
+    public final ModeSetting styleSetting = new ModeSetting("模式", "Old", "Panel", "New").withDefault("Old");
 
     public ClickGuiModule() {
-        super("ClickGui", Category.RENDER, 344);
+        super("点击界面", Category.RENDER, 344);
     }
 
     @Override

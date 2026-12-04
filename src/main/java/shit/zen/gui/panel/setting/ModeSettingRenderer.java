@@ -46,7 +46,7 @@ implements SettingRenderer {
             int nameGlow = new Color(255, 255, 255, 100).getRGB();
             TextGlow.drawGlowText(modeSetting.getName(), x, nameY, nameFont, this.applyAlpha(-1, alpha), this.applyAlpha(nameGlow, alpha), 8.0f * scale);
             FontRenderer valueFont = FontPresets.axiformaRegular(14.0f * scale);
-            String selectedValue = modeSetting.getValue() != null ? modeSetting.getValue() : "None";
+            String selectedValue = modeSetting.getValue() != null ? modeSetting.getValue() : "无";
             float selectedWidth = GlHelper.getStringWidth(selectedValue, valueFont);
             float selectedX = (float)dropdownX + ((float)dropdownWidth - selectedWidth) / 2.0f;
             float selectedY = (float)dropdownY + (float)itemHeight / 2.0f - valueFont.getMetrics().capHeight() / 2.0f + 2.0f * scale;

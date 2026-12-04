@@ -202,7 +202,7 @@ extends TargetStyle {
     }
 
     static {
-        currentTargetName = "Round";
+        currentTargetName = "圆角";
         COLOR_PANEL_BG = new Color(0, 0, 0, 80);
         COLOR_HEALTH_BG = new Color(0, 0, 0, 100);
         COLOR_HEALTH_BAR = new Color(0, 150, 255);

@@ -33,7 +33,7 @@ import shit.zen.event.EventTarget;
 public class Stuck
 extends Module {
     public static Stuck INSTANCE;
-    private final ModeSetting modeSetting = new ModeSetting("Mode", "Delay", "Packet").withDefault("Delay");
+    private final ModeSetting modeSetting = new ModeSetting("模式", "Delay", "Packet").withDefault("Delay");
     private int stuckState = 0;
     private Packet<?> capturedPacket;
     private float savedYaw;
@@ -42,7 +42,7 @@ extends Module {
     private final Queue<ServerboundPongPacket> pongQueue = new ConcurrentLinkedQueue<>();
 
     public Stuck() {
-        super("Stuck", Category.PLAYER);
+        super("卡位", Category.PLAYER);
         INSTANCE = this;
     }
 

@@ -72,7 +72,7 @@ extends AntiKBMode {
     }
 
     public NoXZMode() {
-        super("NoXZ");
+        super("无XZ");
         INSTANCE = this;
     }
 

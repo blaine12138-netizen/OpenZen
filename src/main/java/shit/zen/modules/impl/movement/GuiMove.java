@@ -16,7 +16,7 @@ public class GuiMove
 extends Module {
     public static GuiMove INSTANCE;
     public GuiMove() {
-        super("GuiMove", Category.MOVEMENT);
+        super("界面移动", Category.MOVEMENT);
         INSTANCE = this;
     }
 

@@ -131,7 +131,7 @@ implements SettingRenderer {
         if (button == 0 && mouseX >= toggleX && mouseX <= toggleX + toggleWidth && mouseY >= toggleY && mouseY <= toggleY + toggleH) {
             boolean newValue = booleanSetting.getValue() == false;
             booleanSetting.setValue(newValue);
-            String stateLabel = newValue ? "On" : "Off";
+            String stateLabel = newValue ? "开" : "关";
             PanelClickGui.panelClickGui.addToast(booleanSetting.getName() + " is " + stateLabel);
             return true;
         }

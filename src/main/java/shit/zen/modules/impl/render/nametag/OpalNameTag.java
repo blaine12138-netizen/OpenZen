@@ -60,13 +60,13 @@ public class OpalNameTag extends NameTagStyle {
     private final Map<String, Long> nameDecodeTimestamps;
 
     public OpalNameTag() {
-        super("Opal");
+        super("猫眼石");
         this.scaleSetting = NameTags.INSTANCE.scaleSetting;
         this.distanceSetting = NameTags.INSTANCE.distanceSetting;
         this.showHealthSetting = NameTags.INSTANCE.showHealthSetting;
         this.showArmorSetting = NameTags.INSTANCE.showArmorSetting;
         this.mainFont = FontPresets.pingfang(28.0f);
-        this.nameFont = Fonts.getRenderer("AstaSans-Medium.ttf", 28.0f);
+        this.nameFont = Fonts.getRenderer("pingfang_sc_regular.ttf", 28.0f);
         this.iconFont = Fonts.getRenderer("MaterialIcons-Regular.ttf", 28.0f);
         this.paint = new Paint();
         this.entityPositions = new ConcurrentHashMap<>();
@@ -77,7 +77,7 @@ public class OpalNameTag extends NameTagStyle {
 
     @Override
     public String getName() {
-        return "Opal";
+        return "猫眼石";
     }
 
     @Override

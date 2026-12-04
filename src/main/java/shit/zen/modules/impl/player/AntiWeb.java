@@ -44,7 +44,7 @@ public class AntiWeb extends Module {
     private BlockPos waterSourcePos = null;
 
     public AntiWeb() {
-        super("AntiWeb", Category.PLAYER);
+        super("反蛛网", Category.PLAYER);
         INSTANCE = this;
     }
 

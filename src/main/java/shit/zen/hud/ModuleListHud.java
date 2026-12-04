@@ -18,7 +18,7 @@ import shit.zen.event.EventTarget;
 public class ModuleListHud
 extends HudElement {
     public ModuleListHud() {
-        super("ModuleList");
+        super("模块列表");
     }
 
     private List<Module> getVisibleModules() {

@@ -48,22 +48,22 @@ public class ESP extends Module {
             }
         }
 
-    private final ModeSetting modeSetting = new ModeSetting("Mode", "Glow", "Outlined 2D").withDefault("Outlined 2D");
-    private final BooleanSetting skeletonSetting = new BooleanSetting("Skeleton", false);
-    private final BooleanSetting playersSetting = new BooleanSetting("Players", true);
-    private final BooleanSetting mobsSetting = new BooleanSetting("Mobs", false);
-    private final BooleanSetting animalsSetting = new BooleanSetting("Animals", false);
-    private final BooleanSetting itemsSetting = new BooleanSetting("Items", false);
-    private final BooleanSetting arrowsSetting = new BooleanSetting("Arrows", true);
+    private final ModeSetting modeSetting = new ModeSetting("模式", "Glow", "Outlined 2D").withDefault("Outlined 2D");
+    private final BooleanSetting skeletonSetting = new BooleanSetting("骨架", false);
+    private final BooleanSetting playersSetting = new BooleanSetting("玩家", true);
+    private final BooleanSetting mobsSetting = new BooleanSetting("怪物", false);
+    private final BooleanSetting animalsSetting = new BooleanSetting("动物", false);
+    private final BooleanSetting itemsSetting = new BooleanSetting("物品", false);
+    private final BooleanSetting arrowsSetting = new BooleanSetting("箭矢", true);
     private final Map<Entity, Pair<Vector4d, Boolean>> entityBoxPositions = new HashMap<>();
     private final Map<Entity, float[][]> playerBoneRotations = new HashMap<>();
-    private final BooleanSetting showHealthBarSetting = new BooleanSetting("Show Health Bar", true);
-    private final ModeSetting healthBarPositionSetting = new ModeSetting("Health Bar Position", "Bottom", "Top", "Left", "Right").withDefault("Bottom");
+    private final BooleanSetting showHealthBarSetting = new BooleanSetting("显示血条", true);
+    private final ModeSetting healthBarPositionSetting = new ModeSetting("血条位置", "Bottom", "Top", "Left", "Right").withDefault("Bottom");
     private final List<Entity> visibleEntities = new ArrayList<>();
     private final List<Vector2f> projectedPoints = new ArrayList<>();
 
     public ESP() {
-        super("ESP", Category.RENDER);
+        super("透视", Category.RENDER);
         INSTANCE = this;
     }
 

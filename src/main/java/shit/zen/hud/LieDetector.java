@@ -28,7 +28,7 @@ extends HudElement {
     final Timer soundTimer = new Timer();
 
     public LieDetector() {
-        super("LieDetector");
+        super("测谎器");
         this.setWidth(this.panelDisplayWidth);
         this.setHeight(this.panelDisplayHeight);
     }

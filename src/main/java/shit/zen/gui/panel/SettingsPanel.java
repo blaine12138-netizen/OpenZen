@@ -285,9 +285,9 @@ extends ClientBase {
 
     private String getModuleDescription(Module module) {
         try {
-            return "This module provides " + module.getName().toLowerCase() + " functionality.";
+            return "本模块提供 " + module.getName().toLowerCase() + " functionality.";
         } catch (Exception exception) {
-            return "No description available.";
+            return "暂无描述";
         }
     }
 
@@ -390,7 +390,7 @@ extends ClientBase {
         int toggleY = panelY + (headerHeight - toggleHeight) / 2;
         if (button == 0 && mouseX >= toggleX && mouseX <= toggleX + toggleHeight * 2 && mouseY >= toggleY && mouseY <= toggleY + toggleHeight) {
             this.currentModule.toggle();
-            String stateLabel = this.currentModule.isEnabled() ? "On" : "Off";
+            String stateLabel = this.currentModule.isEnabled() ? "开" : "关";
             PanelClickGui.panelClickGui.addToast(this.currentModule.getName() + " Module " + stateLabel);
             return true;
         }

@@ -173,7 +173,7 @@ extends HudElement {
     boolean isRightAligned = false;
 
     public KeyBindsHud() {
-        super("KeyBinds");
+        super("按键绑定");
         this.setWidth(150.0f);
         this.setHeight(100.0f);
         this.setEnabled(true);

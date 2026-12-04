@@ -40,12 +40,10 @@ public class Helper extends Module {
     private static final Map<BlockPos, Integer> lavaPlacements = new HashMap<>();
     private static FluidTracker fluidTracker;
 
-    private final MultiSelectSetting modulesSetting = new MultiSelectSetting(
-            "Mode", "Self Extinguish", "Extinguish Fire", "Block Lava", "Block Water")
-            .withDefaults("Self Extinguish", "Extinguish Fire", "Block Lava", "Block Water");
-    private final BooleanSetting smoothRotationSetting = new BooleanSetting("Legit", false);
-    private final NumberSetting rotationSpeedSetting = new NumberSetting(
-            "Speed", 45, 2, 180, 1, this.smoothRotationSetting::getValue);
+    private final MultiSelectSetting modulesSetting = new MultiSelectSetting("模式", "自动灭火", "Extinguish Fire", "Block Lava", "Block Water")
+            .withDefaults("自动灭火", "Extinguish Fire", "Block Lava", "Block Water");
+    private final BooleanSetting smoothRotationSetting = new BooleanSetting("合法", false);
+    private final NumberSetting rotationSpeedSetting = new NumberSetting("速度", 45, 2, 180, 1, this.smoothRotationSetting::getValue);
     private final NumberSetting rotationFovSetting = new NumberSetting(
             "FOV", 90, 30, 180, 1, this.smoothRotationSetting::getValue);
 
@@ -53,7 +51,7 @@ public class Helper extends Module {
     private Rotation lastTargetRotation;
 
     public Helper() {
-        super("Helper", Category.PLAYER);
+        super("助手", Category.PLAYER);
         INSTANCE = this;
         this.subModuleList.add(new SelfExtinguish());
         this.subModuleList.add(new ExtinguishFire());

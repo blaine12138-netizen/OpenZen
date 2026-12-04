@@ -26,8 +26,8 @@ import shit.zen.event.EventTarget;
 public class AntiBots
 extends Module {
     public static AntiBots INSTANCE;
-    private final NumberSetting newPlayerTimeout = new NumberSetting("Respawn Time", 2500.0, 0.0, 10000.0, 100.0);
-    private final BooleanSetting debug = new BooleanSetting("Debug", true);
+    private final NumberSetting newPlayerTimeout = new NumberSetting("复活时间", 2500.0, 0.0, 10000.0, 100.0);
+    private final BooleanSetting debug = new BooleanSetting("调试", true);
     private static final Map<UUID, String> suspectNames;
     private static final Map<Integer, String> confirmedBotNames;
     private static final Map<UUID, Long> suspectJoinTimes;
@@ -35,7 +35,7 @@ extends Module {
     private static final Map<UUID, Long> playerAddTimes;
 
     public AntiBots() {
-        super("AntiBots", Category.COMBAT);
+        super("反机器人", Category.COMBAT);
         INSTANCE = this;
     }
 

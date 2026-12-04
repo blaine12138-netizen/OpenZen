@@ -93,16 +93,16 @@ extends ClientBase {
     }
 
     private String getUserId() {
-        return ZenClient.username != null && !ZenClient.username.isEmpty() ? ZenClient.username : "Unknown";
+        return ZenClient.username != null && !ZenClient.username.isEmpty() ? ZenClient.username : "未知";
     }
 
     private String getUserRole() {
         try {
             if (false) {
                 List<String> roles = new ArrayList<>();
-                if (roles.contains("ROLE_OWNER")) return "Premium";
-                if (roles.contains("ROLE_ADMIN")) return "Admin";
-                if (roles.contains("ROLE_BETA")) return "Beta";
+                if (roles.contains("ROLE_OWNER")) return "高级版";
+                if (roles.contains("ROLE_ADMIN")) return "管理员";
+                if (roles.contains("ROLE_BETA")) return "测试版";
                 return roles.get(0).replace("ROLE_", "");
             }
         } catch (Exception exception) {
@@ -138,15 +138,15 @@ extends ClientBase {
 
     private Color getRoleColor(String role) {
         switch (role.toLowerCase()) {
-            case "owner":
+            case "拥有者":
                 return new Color(220, 53, 69);
             case "admin":
                 return new Color(255, 193, 7);
-            case "beta":
+            case "测试版":
                 return new Color(108, 117, 225);
-            case "vip":
+            case "VIP":
                 return new Color(40, 167, 69);
-            case "premium":
+            case "高级版":
                 return new Color(102, 16, 242);
             default:
                 return new Color(108, 117, 125);

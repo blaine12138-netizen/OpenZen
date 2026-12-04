@@ -58,13 +58,13 @@ import shit.zen.event.EventTarget;
 public class Scaffold extends Module {
     public static Scaffold INSTANCE;
 
-    public final ModeSetting mode = new ModeSetting("Mode", "Normal", "Telly Bridge", "Old Telly", "Keep Y").withDefault("Normal");
-    public final BooleanSetting eagle = new BooleanSetting("Eagle", true, () -> this.mode.is("Normal"));
-    public final BooleanSetting sneak = new BooleanSetting("Sneak", true);
-    public final BooleanSetting snap = new BooleanSetting("Snap", true, () -> this.mode.is("Normal"));
-    public final BooleanSetting renderItemSpoof = new BooleanSetting("Render Item Spoof", true);
-    public final NumberSetting rotationTick = new NumberSetting("Rotation Tick", 3, 1, 6, 1);
-    public final BooleanSetting clutch = new BooleanSetting("Clutch", true);
+    public final ModeSetting mode = new ModeSetting("模式", "Normal", "Telly Bridge", "Old Telly", "Keep Y").withDefault("Normal");
+    public final BooleanSetting eagle = new BooleanSetting("鹰眼", true, () -> this.mode.is("Normal"));
+    public final BooleanSetting sneak = new BooleanSetting("潜行", true);
+    public final BooleanSetting snap = new BooleanSetting("吸附", true, () -> this.mode.is("Normal"));
+    public final BooleanSetting renderItemSpoof = new BooleanSetting("渲染物品欺骗", true);
+    public final NumberSetting rotationTick = new NumberSetting("旋转刻", 3, 1, 6, 1);
+    public final BooleanSetting clutch = new BooleanSetting("缓降", true);
 
     public Rotation correctRotation = new Rotation();
     public Rotation rots = new Rotation();
@@ -87,7 +87,7 @@ public class Scaffold extends Module {
     private boolean canBuildNow;
 
     public Scaffold() {
-        super("Scaffold", Category.MOVEMENT);
+        super("搭桥", Category.MOVEMENT);
         INSTANCE = this;
     }
 

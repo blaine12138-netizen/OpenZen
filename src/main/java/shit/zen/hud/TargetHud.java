@@ -27,10 +27,10 @@ extends HudElement {
     public static final Map<String, AtomicInteger> playerHealthMap = new HashMap<>();
     private float lastHealth;
     private float healthDelta;
-    private final ModeSetting styleMode = new ModeSetting("Mode", "Round").withDefault("Opal");
+    private final ModeSetting styleMode = new ModeSetting("模式", "Round").withDefault("猫眼石");
 
     public TargetHud() {
-        super("TargetHUD");
+        super("目标HUD");
         this.setWidth(200.0f);
         this.setHeight(60.0f);
         TargetStyle.initStyles();

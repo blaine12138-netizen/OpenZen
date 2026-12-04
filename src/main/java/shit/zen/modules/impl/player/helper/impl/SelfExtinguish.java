@@ -52,7 +52,7 @@ extends HelperBase {
     private int aimCooldown = 0;
 
     public SelfExtinguish() {
-        super("Self Extinguish");
+        super("自动灭火");
     }
 
     @Override

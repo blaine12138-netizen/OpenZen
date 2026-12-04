@@ -61,30 +61,30 @@ import shit.zen.event.EventTarget;
 public class InventoryManager extends Module {
     public static InventoryManager INSTANCE;
 
-    private final NumberSetting actionDelaySetting = new NumberSetting("Delay", 200, 0, 500, 10);
-    private final NumberSetting sprintDelayTicksSetting = new NumberSetting("Open Delay", 2, 0, 10, 1);
-    private final NumberSetting dropDelaySetting = new NumberSetting("Drop Delay", 200, 0, 500, 10);
-    private final BooleanSetting autoArmorSetting = new BooleanSetting("Auto Armor", true);
-    private final BooleanSetting throwItemsSetting = new BooleanSetting("Throw Items", true);
-    private final ModeSetting offhandItemSetting = new ModeSetting("Offhand Items", "Golden Apple", "Fishing Rod", "None").withDefault("Projectile");
-    private final ModeSetting bowPrioritySetting = new ModeSetting("Bow Priority", "Crossbow", "Punch Bow").withDefault("Crossbow");
-    private final BooleanSetting inventoryOnlySetting = new BooleanSetting("Inventory Only", true);
-    private final BooleanSetting fastThrowSetting = new BooleanSetting("Fast Throw", false);
-    private final NumberSetting maxEggsSnowballsSetting = new NumberSetting("Max Eggs & Snowballs Size", 64, 16, 256, 16);
-    public final NumberSetting maxBlockSizeSetting = new NumberSetting("Max Block Size", 256, 64, 512, 64);
-    private final NumberSetting maxFoodSizeSetting = new NumberSetting("Max Food Size", 128, 32, 256, 32);
-    private final NumberSetting maxRodSizeSetting = new NumberSetting("Max Rod Size", 1, 1, 16, 1);
-    private final NumberSetting swordSlotSetting = new NumberSetting("Sword Slot", 0, 0, 9, 1);
-    private final NumberSetting blockSlotSetting = new NumberSetting("Block Slot", 0, 0, 9, 1);
-    private final NumberSetting axeSlotSetting = new NumberSetting("Axe Slot", 0, 0, 9, 1);
-    private final NumberSetting pickaxeSlotSetting = new NumberSetting("Pickaxe Slot", 0, 0, 9, 1);
-    private final NumberSetting bowSlotSetting = new NumberSetting("Bow Slot", 0, 0, 9, 1);
-    private final NumberSetting waterBucketSlotSetting = new NumberSetting("Water Bucket Slot", 0, 0, 9, 1);
-    private final NumberSetting pearlSlotSetting = new NumberSetting("Ender Pearl Slot", 0, 0, 9, 1);
-    private final NumberSetting goldenAppleSlotSetting = new NumberSetting("Golden Apple Slot", 0, 0, 9, 1);
-    private final NumberSetting eggsSnowballsSlotSetting = new NumberSetting("Eggs & Snowballs Slot", 0, 0, 9, 1);
-    private final NumberSetting slimeBallSlotSetting = new NumberSetting("Slime Ball Slot", 0, 0, 9, 1);
-    private final NumberSetting crystalSlotSetting = new NumberSetting("Crystal Slot", 0, 0, 9, 1);
+    private final NumberSetting actionDelaySetting = new NumberSetting("延迟", 200, 0, 500, 10);
+    private final NumberSetting sprintDelayTicksSetting = new NumberSetting("打开延迟", 2, 0, 10, 1);
+    private final NumberSetting dropDelaySetting = new NumberSetting("丢弃延迟", 200, 0, 500, 10);
+    private final BooleanSetting autoArmorSetting = new BooleanSetting("自动盔甲", true);
+    private final BooleanSetting throwItemsSetting = new BooleanSetting("投掷物品", true);
+    private final ModeSetting offhandItemSetting = new ModeSetting("副手物品", "Golden Apple", "Fishing Rod", "None").withDefault("Projectile");
+    private final ModeSetting bowPrioritySetting = new ModeSetting("弓优先", "Crossbow", "Punch Bow").withDefault("Crossbow");
+    private final BooleanSetting inventoryOnlySetting = new BooleanSetting("仅背包", true);
+    private final BooleanSetting fastThrowSetting = new BooleanSetting("快速投掷", false);
+    private final NumberSetting maxEggsSnowballsSetting = new NumberSetting("最大蛋&雪球数量", 64, 16, 256, 16);
+    public final NumberSetting maxBlockSizeSetting = new NumberSetting("最大方块数量", 256, 64, 512, 64);
+    private final NumberSetting maxFoodSizeSetting = new NumberSetting("最大食物数量", 128, 32, 256, 32);
+    private final NumberSetting maxRodSizeSetting = new NumberSetting("最大鱼竿数量", 1, 1, 16, 1);
+    private final NumberSetting swordSlotSetting = new NumberSetting("剑槽位", 0, 0, 9, 1);
+    private final NumberSetting blockSlotSetting = new NumberSetting("方块槽位", 0, 0, 9, 1);
+    private final NumberSetting axeSlotSetting = new NumberSetting("斧槽位", 0, 0, 9, 1);
+    private final NumberSetting pickaxeSlotSetting = new NumberSetting("镐槽位", 0, 0, 9, 1);
+    private final NumberSetting bowSlotSetting = new NumberSetting("弓槽位", 0, 0, 9, 1);
+    private final NumberSetting waterBucketSlotSetting = new NumberSetting("水桶槽位", 0, 0, 9, 1);
+    private final NumberSetting pearlSlotSetting = new NumberSetting("末影珍珠槽位", 0, 0, 9, 1);
+    private final NumberSetting goldenAppleSlotSetting = new NumberSetting("金苹果槽位", 0, 0, 9, 1);
+    private final NumberSetting eggsSnowballsSlotSetting = new NumberSetting("蛋&雪球槽位", 0, 0, 9, 1);
+    private final NumberSetting slimeBallSlotSetting = new NumberSetting("史莱姆球槽位", 0, 0, 9, 1);
+    private final NumberSetting crystalSlotSetting = new NumberSetting("水晶槽位", 0, 0, 9, 1);
 
     private static final Timer actionTimer = new Timer();
 
@@ -100,7 +100,7 @@ public class InventoryManager extends Module {
     private int sprintDelayTicks = 0;
 
     public InventoryManager() {
-        super("InventoryManager", Category.PLAYER, 66);
+        super("背包管理", Category.PLAYER, 66);
         INSTANCE = this;
     }
 

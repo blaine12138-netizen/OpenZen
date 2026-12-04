@@ -22,7 +22,7 @@ public class WebUI extends Module {
     private HttpServer httpServer;
 
     public WebUI() {
-        super("WebUI", Category.WORLD);
+        super("网页面板", Category.WORLD);
         setEnabled(false);
     }
 

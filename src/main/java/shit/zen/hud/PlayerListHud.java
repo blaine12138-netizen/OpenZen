@@ -132,7 +132,7 @@ extends HudElement {
     private final Set<UUID> removedEntries = new HashSet<>();
 
     public PlayerListHud() {
-        super("PlayerList");
+        super("玩家列表");
         this.setWidth(150.0f);
         this.setHeight(100.0f);
         this.setEnabled(true);

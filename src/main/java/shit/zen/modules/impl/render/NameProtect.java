@@ -16,12 +16,12 @@ import shit.zen.event.EventTarget;
 public class NameProtect
 extends Module {
     public static NameProtect INSTANCE;
-    private final ModeSetting modeSetting = new ModeSetting("Mode", "Fixed", "Random").withDefault("Fixed");
+    private final ModeSetting modeSetting = new ModeSetting("模式", "Fixed", "Random").withDefault("Fixed");
     private String cachedRandomName = null;
     private final Random random = new Random();
 
     public NameProtect() {
-        super("NameProtect", Category.RENDER);
+        super("名字保护", Category.RENDER);
         INSTANCE = this;
     }
 

@@ -45,7 +45,7 @@ public class FireballBlink extends Module {
     private final LinkedBlockingQueue<Packet<?>> packetQueue;
 
     public FireballBlink() {
-        super("FireballBlink", Category.MOVEMENT);
+        super("火球闪烁", Category.MOVEMENT);
         this.isBackwardsMode = false;
         this.isBypassing = false;
         this.fireballPrepareTick = 0;

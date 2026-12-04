@@ -14,7 +14,7 @@ extends Module {
     public static ModeSetting mode;
 
     public Teams() {
-        super("Teams", Category.WORLD);
+        super("队伍", Category.WORLD);
         instance = this;
     }
 
@@ -47,6 +47,6 @@ extends Module {
     }
 
     static {
-        mode = new ModeSetting("Mode", "Color", "Scoreboard").withDefault("Scoreboard");
+        mode = new ModeSetting("模式", "Color", "Scoreboard").withDefault("Scoreboard");
     }
 }

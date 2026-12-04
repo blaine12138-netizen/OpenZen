@@ -22,15 +22,15 @@ import shit.zen.event.EventTarget;
 
 public class AutoClicker extends Module {
     private final NumberSetting cps = new NumberSetting("CPS", 7, 4, 25, 1);
-    private final ModeSetting clickSide = new ModeSetting("Mode", "Left", "Right", "Both").withDefault("Left");
-    private final ModeSetting clickMethod = new ModeSetting("Click Mode", "Method", "Key", "Mouse").withDefault("Key");
-    private final ModeSetting cpsMode = new ModeSetting("CPS Mode", "Normal", "DBC").withDefault("Normal");
-    private final BooleanSetting breakBlock = new BooleanSetting("Break Block", true);
+    private final ModeSetting clickSide = new ModeSetting("模式", "Left", "Right", "Both").withDefault("Left");
+    private final ModeSetting clickMethod = new ModeSetting("点击模式", "Method", "Key", "Mouse").withDefault("Key");
+    private final ModeSetting cpsMode = new ModeSetting("CPS模式", "Normal", "DBC").withDefault("Normal");
+    private final BooleanSetting breakBlock = new BooleanSetting("破坏方块", true);
     private final Timer leftClickTimer = new Timer();
     private final Timer rightClickTimer = new Timer();
 
     public AutoClicker() {
-        super("AutoClicker", Category.MISC);
+        super("自动点击", Category.MISC);
     }
 
     @Override

@@ -87,7 +87,7 @@ extends ClientBase {
                 return;
             }
             FontRenderer titleFont = FontPresets.axiformaBold(24.0f * scale);
-            String title = "Waiting";
+            String title = "等待中";
             float titleWidth = GlHelper.getStringWidth(title, titleFont);
             float titleX = (float)boxX + (boxWidth - titleWidth) / 2.0f;
             float titleY = (float)boxY + 45.0f * scale;

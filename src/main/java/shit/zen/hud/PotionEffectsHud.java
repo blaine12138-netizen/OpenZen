@@ -110,7 +110,7 @@ extends HudElement {
     private final Paint timerBarPaint = new Paint();
 
     public PotionEffectsHud() {
-        super("Effects");
+        super("药水效果");
         this.setX(10.0f);
         this.setY(50.0f);
         this.setEnabled(true);
